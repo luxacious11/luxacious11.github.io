@@ -285,6 +285,17 @@ body#ST .post:has(.saf-custom) {
         --quote: "heavy is the crown only for the weak";
     }
 
+    //satiah
+    &.luxpost.tia {
+        --squareImage: url('https://64.media.tumblr.com/6a925bb6f67a8f8b5a6db7e903f6e9de/tumblr_pylodqN3hw1vz2ghao4_1280.jpg');
+        --imagePosition: top;
+        --quote: "burning the witch, so she can't burn you first";
+    }
+    &.luxpost.tiahyena {
+        --squareImage: url('https://64.media.tumblr.com/8d06c0e400c17a58640e5189f25e22e9/f0de2eaea190b385-78/s1280x1920/7c82705ddee0ca13acd4ad5964e33729746e372b.jpg');
+        --quote: "burning the witch, so she can't burn you first";
+    }
+
     //simon
     &.saf-9 .luxpost {
         --rgb: 180, 199, 129;
