@@ -35,12 +35,12 @@
 </form>
 <script>
 
-    fetch(`https://opensheet.elk.sh/${sheetID}/Characters`)
+    fetch(fetchURL('Characters'))
     .then((response) => response.json())
     .then((characterData) => {
         storedCharacters = [...characterData];
 
-        fetch(`https://opensheet.elk.sh/${sheetID}/Threads`)
+        fetch(fetchURL('Threads'))
         .then((response) => response.json())
         .then((threadData) => {
             storedThreads = [...threadData];

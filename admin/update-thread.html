@@ -174,12 +174,12 @@
     <button type="submit" class="fullWidth">Submit</button>
 </form>
 <script>
-    fetch(`https://opensheet.elk.sh/${sheetID}/Tagging`)
+    fetch(fetchURL('Tagging'))
     .then((response) => response.json())
     .then((tagData) => {
         storedTags = [...tagData];
 
-        fetch(`https://opensheet.elk.sh/${sheetID}/Threads`)
+        fetch(fetchURL('Threads'))
         .then((response) => response.json())
         .then((threadData) => {
             storedThreads = [...threadData];

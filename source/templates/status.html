@@ -3,10 +3,10 @@
     <canvas id="@@siteID"></canvas>
 </div>
 <script>
-    fetch(`https://opensheet.elk.sh/${sheetID}/Threads`)
+    fetch(fetchURL('Threads'))
     .then((response) => response.json())
     .then((threadData) => {
-        fetch(`https://opensheet.elk.sh/${sheetID}/Sites`)
+        fetch(fetchURL('Sites'))
         .then((response) => response.json())
         .then((siteData) => {
             //set overall variables

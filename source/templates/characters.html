@@ -63,16 +63,16 @@
     //set class variables
     let $container = $('#characters--rows');
 
-    fetch(`https://opensheet.elk.sh/${sheetID}/Tagging`)
+    fetch(fetchURL('Tagging'))
     .then((response) => response.json())
     .then((tagData) => {
-        fetch(`https://opensheet.elk.sh/${sheetID}/Characters`)
+        fetch(fetchURL('Characters'))
         .then((response) => response.json())
         .then((characterData) => {
-            fetch(`https://opensheet.elk.sh/${sheetID}/Freeforms`)
+            fetch(fetchURL('Freeforms'))
             .then((response) => response.json())
             .then((longformData) => {
-                fetch(`https://opensheet.elk.sh/${sheetID}/Sites`)
+                fetch(fetchURL('Sites'))
                 .then((response) => response.json())
                 .then((siteData) => {
                     let siteObject = siteName !== 'all' ? siteData.filter(item => item.Site === siteName) : siteData;

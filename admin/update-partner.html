@@ -129,7 +129,7 @@
     <button type="submit" class="fullWidth">Submit</button>
 </form>
 <script>
-    fetch(`https://opensheet.elk.sh/${sheetID}/Partners`)
+    fetch(fetchURL('Partners'))
     .then((response) => response.json())
     .then((partnerData) => {
         storedPartners = [...partnerData];

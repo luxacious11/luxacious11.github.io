@@ -33,12 +33,12 @@
 </form>
 <script>
     let storedApps = [];
-    fetch(`https://opensheet.elk.sh/${sheetID}/Characters`)
+    fetch(fetchURL('Characters'))
     .then((response) => response.json())
     .then((charData) => {
         storedCharacters = [...charData];
         
-        fetch(`https://opensheet.elk.sh/${sheetID}/Freeforms`)
+        fetch(fetchURL('Freeforms'))
         .then((response) => response.json())
         .then((appData) => {
             storedApps = [...appData];

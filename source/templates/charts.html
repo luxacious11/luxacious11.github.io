@@ -55,13 +55,13 @@
     //set overall variables
     let siteName = '@@sitename';
 
-    fetch(`https://opensheet.elk.sh/${sheetID}/Characters`)
+    fetch(fetchURL('Characters'))
     .then((response) => response.json())
     .then((characterData) => {
-        fetch(`https://opensheet.elk.sh/${sheetID}/Threads`)
+        fetch(fetchURL('Threads'))
         .then((response) => response.json())
         .then((threadData) => {
-            fetch(`https://opensheet.elk.sh/${sheetID}/Sites`)
+            fetch(fetchURL('Sites'))
             .then((response) => response.json())
             .then((siteData) => {
                 let siteObject = siteName !== 'all' ? siteData.filter(item => item.Site === siteName) : siteData;

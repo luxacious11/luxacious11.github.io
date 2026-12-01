@@ -211,12 +211,12 @@
     let siteName = 'all';
     let siteObject, staticThreads, staticRecords;
 
-    fetch(`https://opensheet.elk.sh/${sheetID}/Sites`)
+    fetch(fetchURL('Sites'))
     .then((response) => response.json())
     .then((siteData) => {
         siteObject = siteName !== 'all' ? siteData.filter(item => item.Site === siteName) : siteData;
 
-        fetch(`https://opensheet.elk.sh/${sheetID}/Threads`)
+        fetch(fetchURL('Threads'))
         .then((response) => response.json())
         .then((threadData) => {
             if(siteObject.length === 1) {
@@ -225,7 +225,7 @@
                 staticThreads = [...threadData];
             }
 
-            fetch(`https://opensheet.elk.sh/${sheetID}/Writing`)
+            fetch(fetchURL('Writing'))
             .then((response) => response.json())
             .then((recordsData) => {
                 let filteredRecords = [];
