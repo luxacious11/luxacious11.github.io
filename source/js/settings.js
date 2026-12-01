@@ -151,3 +151,7 @@ const noLegend = {
         }
     }
 };
+
+function fetchURL(sheetName) {
+    return `https://opensheet.de-luxe-cornsnakes.workers.dev/${sheetID}/${sheetName}`;
+}
